@@ -4,7 +4,7 @@ For an unsorted array, only the following operation can be performed:<br>
 flip(arr, i): Reverse/flip the entire array from 0 to i.<br>
 
 **# Implementation:**<br>
-Let's call the array arr[ ] and the size of the array n.<br>
+Let us call the array arr[ ] and the size of the array n.<br>
 •	Start with the current size of n and reduce it by one while it's greater than 1. Let curr_size be the current size. For each curr_size, do the following.<br>
 •	Find the greatest element's index in arr[0..curr size-1]. Make the index ‘gi'.<br>
 •	Call the function flip(arr, gi) to reverse all the elements till the greatest element.<br>
