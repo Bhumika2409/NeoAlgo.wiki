@@ -1,7 +1,7 @@
 **# Pancake Sort:**
 When a spatula can be used at any place in the stack and can turn all pancakes over it, pancake sorting is a mathematical problem of sorting a disordered stack of pancakes in order of height. Least number of pancake flips required for a particular number of pancakes is called the pancake number.
 For an unsorted array, only the following operation can be performed:<br>
-flip(arr, i): Reverse/flip the entire array from 0 to i.<br>
+flip(arr,i): Reverse/flip the entire array from 0 to i.<br>
 
 **# Implementation:**<br>
 Let's call the array arr[ ] and the size of the array n.<br>
