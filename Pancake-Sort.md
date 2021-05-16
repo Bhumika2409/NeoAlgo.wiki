@@ -11,8 +11,8 @@ Let us call the array arr[ ] and the size of the array n.<br>
 •	Call the function flip(arr, curr_size-1) to reverse all elements till the current size-1.<br>
 
 **# Applications:**<br>
-•	It is used in parallel processor networks as it provides an effective routing algorithm between processors.<br>
-•	It is used when only reversing operation is allowed for sorting.<br>
+•	It can be used in parallel processor networks as it provides an effective routing algorithm between processors.<br>
+•	It can be used when only reversing operation is allowed for sorting.<br>
 
 **# Complexities:**<br>
 •	Time complexity is of order O(n)<br>
